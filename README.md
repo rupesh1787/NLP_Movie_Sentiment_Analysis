@@ -77,15 +77,4 @@ Then open the local URL shown in terminal (usually `http://localhost:8501`).
    - `0` -> Negative
 4. Confidence is shown when probability output is available.
 
-## Known Notes
 
-- If your pickled model/vectorizer were trained with a different `scikit-learn` version, you may see compatibility warnings.
-- For best results, keep training and runtime `scikit-learn` versions aligned.
-
-## Future Improvements
-
-- Train on a larger labeled dataset for better accuracy.
-- Export prediction history to CSV.
-- Add model/version metadata to the UI.
-
-This project is for educational/demo use. Add a license file if you plan to distribute it publicly.

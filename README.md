@@ -88,6 +88,4 @@ Then open the local URL shown in terminal (usually `http://localhost:8501`).
 - Export prediction history to CSV.
 - Add model/version metadata to the UI.
 
-## License
-
 This project is for educational/demo use. Add a license file if you plan to distribute it publicly.
